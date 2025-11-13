@@ -4,7 +4,7 @@ import exploreIcon from "../assets/img/explore.svg";
 import subscriptionsIcon from "../assets/img/subscriptions.svg";
 import libraryIcon from "../assets/img/library.svg";
 import historyIcon from "../assets/img/history.svg";
-import yourVideosIcon from "../assets/img/yourvideos.svg";
+import yourVideosIcon from "../assets/img/yourVideos.svg";
 import watchLaterIcon from "../assets/img/watchlater.svg";
 import likedVideosIcon from "../assets/img/likedvideos.svg";
 import showMoreIcon from "../assets/img/showmore.svg";
